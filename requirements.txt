@@ -1,0 +1,7 @@
+aiogram==3.26.0
+Telethon==1.42.0
+pydantic-settings==2.13.1
+tortoise-orm==1.1.7
+asyncpg==0.31.0
+tzdata==2025.3
+uvloop==0.22.1
